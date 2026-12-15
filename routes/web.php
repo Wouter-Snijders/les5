@@ -1,0 +1,11 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+Route::livewire('/counter', 'pages::counter');
+
+Route::livewire('/tasks', 'pages::⚡tasks');
